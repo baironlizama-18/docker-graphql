@@ -33,7 +33,7 @@ jobs:
 
     - name: Push Docker Image
       run: |
-        docker push -t bairon07/docker-graphq:0.0.2 .
+        docker push bairon07/docker-graphq:0.0.2
         
         
         
